@@ -162,3 +162,7 @@ yours) or 409 (conflict: already sold, date taken, status already changed).
 | PUT | `/api/pottery/:id` | customer (owner) | edit, only while requested |
 | POST | `/api/pottery/:id/cancel` | customer (owner) | only while requested |
 | POST | `/api/pottery/:id/accept` · `/decline` | studio | only while requested |
+
+---
+
+Built by [G Nandakishore Reddy](https://www.nandakishore.dev) · more projects at [nandakishore.dev](https://www.nandakishore.dev)
